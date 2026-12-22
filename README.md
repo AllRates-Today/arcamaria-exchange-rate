@@ -32,60 +32,60 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by ARCA Customs — 50 rates. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-22 by ARCA Customs — 50 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | ANG | ARS | buy | 909.497207 |
 | ANG | ARS | sell | 909.497207 |
-| AUD | ARS | buy | 1048.7882 |
-| AUD | ARS | sell | 1057.8744 |
-| BOB | ARS | buy | 138.553191 |
-| BOB | ARS | sell | 138.553191 |
-| BRL | ARS | buy | 287.013857 |
-| BRL | ARS | sell | 287.013857 |
-| CAD | ARS | buy | 1125.31063 |
-| CAD | ARS | sell | 1133.267555 |
-| CHF | ARS | buy | 1868.543798 |
-| CHF | ARS | sell | 1881.48148 |
-| CLP | ARS | buy | 1.621902 |
-| CLP | ARS | sell | 1.621902 |
-| CNY | ARS | buy | 236.209142 |
-| CNY | ARS | sell | 248.019599 |
-| COP | ARS | buy | 0.472926 |
-| COP | ARS | sell | 0.472926 |
-| CZK | ARS | buy | 71.212983 |
-| CZK | ARS | sell | 71.212983 |
-| DKK | ARS | buy | 231.269603 |
-| DKK | ARS | sell | 234.153755 |
-| EUR | ARS | buy | 1730.5491 |
-| EUR | ARS | sell | 1744.2392 |
-| GBP | ARS | buy | 2067.1392 |
-| GBP | ARS | sell | 2083.5144 |
-| ILS | ARS | buy | 489.697699 |
-| ILS | ARS | sell | 489.697699 |
-| JPY | ARS | buy | 10.010369 |
-| JPY | ARS | sell | 10.083784 |
-| MXN | ARS | buy | 81.564761 |
-| MXN | ARS | sell | 81.564761 |
-| NOK | ARS | buy | 162.099202 |
-| NOK | ARS | sell | 164.580287 |
-| NZD | ARS | buy | 873.9104 |
-| NZD | ARS | sell | 873.9104 |
-| PEN | ARS | buy | 468.031279 |
-| PEN | ARS | sell | 468.031279 |
-| PYG | ARS | buy | 0.26153 |
-| PYG | ARS | sell | 0.26153 |
-| RUB | ARS | buy | 19.694541 |
-| RUB | ARS | sell | 19.694541 |
-| SEK | ARS | buy | 153.64379 |
-| SEK | ARS | sell | 156.110472 |
+| AUD | ARS | buy | 1050.5691 |
+| AUD | ARS | sell | 1059.6652 |
+| BOB | ARS | buy | 139.026473 |
+| BOB | ARS | sell | 139.026473 |
+| BRL | ARS | buy | 287.049281 |
+| BRL | ARS | sell | 287.049281 |
+| CAD | ARS | buy | 1127.899197 |
+| CAD | ARS | sell | 1135.8716 |
+| CHF | ARS | buy | 1871.136147 |
+| CHF | ARS | sell | 1884.091254 |
+| CLP | ARS | buy | 1.599843 |
+| CLP | ARS | sell | 1.599843 |
+| CNY | ARS | buy | 236.152827 |
+| CNY | ARS | sell | 247.960468 |
+| COP | ARS | buy | 0.468429 |
+| COP | ARS | sell | 0.468429 |
+| CZK | ARS | buy | 71.263482 |
+| CZK | ARS | sell | 71.263482 |
+| DKK | ARS | buy | 231.335879 |
+| DKK | ARS | sell | 234.220477 |
+| EUR | ARS | buy | 1730.711 |
+| EUR | ARS | sell | 1744.402 |
+| GBP | ARS | buy | 2070.0534 |
+| GBP | ARS | sell | 2086.4448 |
+| ILS | ARS | buy | 487.629545 |
+| ILS | ARS | sell | 487.629545 |
+| JPY | ARS | buy | 10.007273 |
+| JPY | ARS | sell | 10.080669 |
+| MXN | ARS | buy | 81.529632 |
+| MXN | ARS | sell | 81.529632 |
+| NOK | ARS | buy | 162.728983 |
+| NOK | ARS | sell | 165.214462 |
+| NZD | ARS | buy | 876.8408 |
+| NZD | ARS | sell | 876.8408 |
+| PEN | ARS | buy | 465.901611 |
+| PEN | ARS | sell | 465.901611 |
+| PYG | ARS | buy | 0.262581 |
+| PYG | ARS | sell | 0.262581 |
+| RUB | ARS | buy | 19.698759 |
+| RUB | ARS | sell | 19.698759 |
+| SEK | ARS | buy | 153.538437 |
+| SEK | ARS | sell | 156.004331 |
 | USD | ARS | buy | 1619 |
 | USD | ARS | sell | 1628 |
-| UYU | ARS | buy | 39.297568 |
-| UYU | ARS | sell | 39.297568 |
-| ZAR | ARS | buy | 91.860111 |
-| ZAR | ARS | sell | 91.860111 |
+| UYU | ARS | buy | 39.27671 |
+| UYU | ARS | sell | 39.27671 |
+| ZAR | ARS | buy | 91.311908 |
+| ZAR | ARS | sell | 91.311908 |
 
 </details>
 
