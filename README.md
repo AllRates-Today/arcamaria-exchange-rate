@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by ARCA Customs — 50 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-23 by ARCA Customs (the API currently flags this table as stale) — 50 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
